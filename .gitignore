@@ -1,0 +1,7 @@
+﻿frames/
+post/
+*.blend
+*.json
+*.wav
+*.mp4
+.venv/

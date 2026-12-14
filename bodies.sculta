@@ -1,0 +1,13 @@
+# Three body reel: one stylised body per colour (core, faceted glass shell, orbital ring)
+# Body A amber, body B teal, body C rose. Placed apart only for the preview; Blender re-positions them.
+a_core = icosphere(0.22, subdiv=4) | mat("a_core", color=(1.0, 0.62, 0.25), emissive=(1.0, 0.55, 0.18), roughness=0.3) | move(-1.4, 0, 0)
+a_shell = icosphere(0.34, subdiv=1) | flat() | mat("a_shell", color=(1.0, 0.8, 0.6, 0.25), transmission=0.9, roughness=0.05, alpha=0.35) | move(-1.4, 0, 0)
+a_ring = torus(0.52, 0.008, segs=96, rings=8) | rot(68, 0, 20) | mat("a_ring", color=(1.0, 0.7, 0.35), emissive=(1.0, 0.6, 0.25)) | move(-1.4, 0, 0)
+
+b_core = icosphere(0.22, subdiv=4) | mat("b_core", color=(0.3, 0.9, 0.95), emissive=(0.2, 0.85, 0.95), roughness=0.3)
+b_shell = icosphere(0.34, subdiv=1) | flat() | mat("b_shell", color=(0.7, 0.95, 1.0, 0.25), transmission=0.9, roughness=0.05, alpha=0.35)
+b_ring = torus(0.52, 0.008, segs=96, rings=8) | rot(72, 0, -35) | mat("b_ring", color=(0.4, 0.9, 1.0), emissive=(0.3, 0.85, 1.0))
+
+c_core = icosphere(0.22, subdiv=4) | mat("c_core", color=(1.0, 0.35, 0.5), emissive=(1.0, 0.28, 0.45), roughness=0.3) | move(1.4, 0, 0)
+c_shell = icosphere(0.34, subdiv=1) | flat() | mat("c_shell", color=(1.0, 0.7, 0.8, 0.25), transmission=0.9, roughness=0.05, alpha=0.35) | move(1.4, 0, 0)
+c_ring = torus(0.52, 0.008, segs=96, rings=8) | rot(64, 0, 75) | mat("c_ring", color=(1.0, 0.45, 0.6), emissive=(1.0, 0.35, 0.55)) | move(1.4, 0, 0)
